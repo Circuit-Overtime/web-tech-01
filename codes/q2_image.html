@@ -4,10 +4,77 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <title>College Image</title>
+  <title>JIS University Campus</title>
+
+  <style>
+    .college-card {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .college-card img {
+      width: 100%;
+      max-width: 560px;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin: 20px auto;
+    }
+
+    .college-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .college-card p {
+      box-shadow: none;
+      background: transparent;
+      padding: 0;
+      max-width: 550px;
+      margin: 0 auto 15px;
+      color: #4b5563;
+    }
+
+    .college-tag {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background: #eff6ff;
+      color: #2563eb;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
+
 <body>
+
   <h1>My College</h1>
-  <img src="../college_image.png" width="200" height="150" alt="Illustration representing JIS University campus">
+
+  <div class="college-card">
+
+    <h2>JIS University</h2>
+
+    <p>
+      A glimpse of the JIS University campus, where learning, technology,
+      innovation, and student development come together.
+    </p>
+
+    <img
+      src="../college_image.png"
+      width="200"
+      height="150"
+      alt="JIS University campus"
+    >
+
+    <span class="college-tag">Kolkata, West Bengal</span>
+
+  </div>
+
 </body>
 </html>
