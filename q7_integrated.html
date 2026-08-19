@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration</h1>
+
+  <h2>About JIS University</h2>
+  <p>JIS University, Kolkata provides an academic environment where students can learn core engineering concepts, develop practical skills, participate in technical activities, and work on projects that connect classroom learning with real-world applications.</p>
+
+  <img src="college_image.svg" width="200" height="150" alt="Illustration representing JIS University campus">
+
+  <hr>
+
+  <h2>Student Information</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+      <th>Roll Number</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Semester</th>
+      <th>CGPA</th>
+    </tr>
+    <tr><td>CSE701</td><td>Ayushman Bhattacharya</td><td>CSE</td><td>7th</td><td>8.75</td></tr>
+    <tr><td>CSE702</td><td>Vivek Yadav</td><td>CSE</td><td>7th</td><td>8.42</td></tr>
+    <tr><td>CSE703</td><td>Anwesha Chakraborty</td><td>CSE</td><td>7th</td><td>8.91</td></tr>
+    <tr><td>CSE704</td><td>Souvik Das</td><td>CSE</td><td>7th</td><td>8.33</td></tr>
+    <tr><td>CSE705</td><td>Karan Ray</td><td>CSE</td><td>7th</td><td>8.58</td></tr>
+  </table>
+
+  <hr>
+
+  <h2>Registration Form</h2>
+  <form action="#" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="roll">Roll Number:</label><br>
+    <input type="text" id="roll" name="roll" required><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <label for="mobile">Mobile Number:</label><br>
+    <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" maxlength="10" required><br><br>
+
+    <strong>Gender:</strong><br>
+    <input type="radio" id="male" name="gender" value="Male" required>
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label><br>
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label><br><br>
+
+    <strong>Skills:</strong><br>
+    <input type="checkbox" id="html" name="skills" value="HTML">
+    <label for="html">HTML</label><br>
+    <input type="checkbox" id="css" name="skills" value="CSS">
+    <label for="css">CSS</label><br>
+    <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+    <label for="javascript">JavaScript</label><br>
+    <input type="checkbox" id="python" name="skills" value="Python">
+    <label for="python">Python</label><br>
+    <input type="checkbox" id="java" name="skills" value="Java">
+    <label for="java">Java</label><br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
